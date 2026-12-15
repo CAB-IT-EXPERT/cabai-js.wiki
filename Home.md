@@ -8,6 +8,12 @@ Welcome! Try a shop or a salon, then connect your own site. Start with a working
 
 ![Shopping and appointments](https://raw.githubusercontent.com/CAB-IT-EXPERT/cabai-js/main/assets/tour.gif)
 
+## 🗺️ Explore all 165 SDK methods
+
+[🌐 Widget](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget) · [🔑 Account](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Accounts) · [🤖 Assistants](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Assistants) · [📚 Training](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Training) · [💬 Integrations](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🧾 Billing](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Billing)
+
+[View the complete map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map) · [Check permissions](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Permissions) · [Look up a private order](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Order-status)
+
 ## What would you like to build?
 
 | Goal | Start here |
