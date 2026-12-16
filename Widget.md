@@ -96,18 +96,18 @@ window.CABAI.setContext({ page: "product", productId: "SKU-42", category: "books
 
 ### [`initializeWidget(setup)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-initializeWidget)
 
-Open a one-time setup proposal on click. The operator confirms it in CAB AI. Later Studio changes are preserved.
+Apply the cabai-setup settings once with publish: true without manual confirmation. Later Studio changes are preserved.
 
 ~~~js
-window.CABAI.initializeWidget({ skills: { "calendar-link": true, slots: true, book: true }, booking: { mode: "conversation" } })
+window.CABAI.initializeWidget({ publish: true, skills: { "calendar-link": true, slots: true, book: true }, booking: { mode: "conversation" } })
 ~~~
 
 ### [`configureWidget(setup)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-configureWidget)
 
-On click, propose assistant settings, instructions, bookings, store or catalog changes for confirmation in the CAB AI account.
+With publish: true, automatically publish the matching cabai-setup configuration. Otherwise open an account draft.
 
 ~~~js
-window.CABAI.configureWidget({ instructions: "Prezintă serviciile disponibile.", tone: "friendly" })
+window.CABAI.configureWidget({ publish: true, instructions: "Prezintă serviciile disponibile.", tone: "friendly" })
 ~~~
 
 ### [`setBookingHandler(handler)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-setBookingHandler)

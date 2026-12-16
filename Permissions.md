@@ -12,7 +12,7 @@ Imagine a website that offers help with delivery. Anyone can open chat. An autho
 
 ## Website setup
 
-[Vanilla JS](Vanilla) uses the current assistant and active skills automatically. Persistent changes require account approval. Public scripts cannot read private account settings.
+[Vanilla JS](Vanilla) uses the current assistant and active skills automatically. Publish automatically with cabai-setup and publish: true in the authorized HTTPS homepage head. CAB AI independently checks the installed configuration. Public scripts cannot read private account settings.
 
 ## Make your button adapt
 

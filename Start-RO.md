@@ -45,7 +45,7 @@ Pe site-ul tău poți începe doar cu afișarea produselor. Când vrei să apar�
 
 ## 5. Verifică accesul
 
-Publică asistentul și autorizează domeniul site-ului. Verifică prin `window.CABAI.getPermissions()` ce funcții sunt disponibile. Drepturile actuale se aplică automat și paginilor deschise. Pentru configurarea permanentă, titularul sau un membru cu acces confirmă în CAB AI.
+Publică asistentul și autorizează domeniul site-ului. Verifică prin `window.CABAI.getPermissions()` ce funcții sunt disponibile. Drepturile actuale se aplică automat și paginilor deschise. Pentru publicare automată, pune blocul cabai-setup cu publish: true în head pe pagina principală HTTPS. Vezi [exemplul complet](Vanilla-RO).
 
 Pentru starea unei comenzi, activează skill-ul din **Support**. Integrarea are nevoie de sesiune semnată și de verificarea clientului pe serverul magazinului. Încearcă mai întâi cu două conturi fictive. Fiecare trebuie să își poată vedea doar comenzile proprii.
 
