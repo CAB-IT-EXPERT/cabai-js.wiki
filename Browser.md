@@ -43,9 +43,11 @@ Start with [the two browser files](https://github.com/CAB-IT-EXPERT/cabai-js/tre
 
 The widget can finish loading before or after this code runs. The check handles the first case, while the event handles the second.
 
+[Connect your CRM and store with Vanilla JS](Vanilla)
+
 ## Add a helpful suggestion
 
-In Studio, enable the optional prefill permission and publish it. Attach the following function to a deliberate visitor action. A draft belongs to the visitor, so leave it unchanged if prefill is unavailable.
+Attach the following function to a deliberate visitor action. A draft belongs to the visitor, so leave it unchanged if prefill is unavailable.
 
 ~~~js
 async function askAboutHeadphones() {
@@ -64,6 +66,6 @@ async function askAboutHeadphones() {
 
 ## Final check
 
-Open the page twice. Confirm one widget appears. Try keyboard focus, a narrow mobile viewport and a change of language. Remove an optional permission, save and verify that the action stops. Keep server API credentials out of page source and browser storage.
+Open the page twice. Confirm one widget appears. Try keyboard focus, a narrow mobile viewport and a change of language. Withdraw a skill and check that its action stops. Keep server API credentials out of page source and browser storage.
 
 [View the browser methods](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget) · [Installation guide](https://ai.cab-it.ro/en/integrations)

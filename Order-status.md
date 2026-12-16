@@ -6,7 +6,7 @@ An order lookup should answer one question without exposing another customer’s
 
 1. In Studio open **Support**, enable the order status skill for the assistant and check that the plan permits it.
 2. Decide which identifiers your shop can actually verify. For example, an order reference and delivery postcode. Avoid asking for payment details.
-3. Configure the requested fields, the local lookup path and clear instructions through the SDK. Review the draft, enable the optional browser action if you need it and publish.
+3. Configure the requested fields, the local lookup path and clear instructions through the SDK. Review and publish the draft.
 4. Configure signed widget sessions from your backend for the approved storefront. Order status requires a signed session. Authenticate the customer independently on the store.
 5. Test using two invented customers in your own staging CRM.
 

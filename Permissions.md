@@ -5,18 +5,18 @@ Imagine a website that offers help with delivery. Anyone can open chat. An autho
 | Task | Where to configure it | What to verify |
 | --- | --- | --- |
 | Display the public widget | Studio → Installation and code | Correct assistant, published revision and domain |
-| Let page scripts use an optional method | Vanilla JS permissions | Select the method, save and publish |
+| Use a public widget method | Published assistant | Check the current skill and domain |
 | Look up a private record | Store backend and signed session | Verified visitor and ownership of the specific record |
 | Automate administrative work | API key permissions | A server-only credential with the required scope |
 | Enable a feature for the assistant | Plan, assistant rights and skill settings | All applicable rights remain active |
 
-## Why is there an extra browser permission?
+## Website setup
 
-A visitor can ask an enabled assistant a question while the site's JavaScript has no permission to initiate the same operation. The second control lets you decide which actions other scripts running on your site can trigger. For example, grant a product suggestion button access to a public catalog while keeping order lookup disabled.
+[Vanilla JS](Vanilla) uses the current assistant and active skills automatically. Persistent changes require account approval. Public scripts cannot read private account settings.
 
 ## Make your button adapt
 
-Once the widget is ready, check optional access and always handle refusal. This example starts a stock enquiry only when a visitor asks.
+Once the widget is ready, check available actions and always handle refusal. This example starts a stock enquiry only when a visitor asks.
 
 ~~~js
 async function showStockFor(sku) {
@@ -33,13 +33,13 @@ async function showStockFor(sku) {
 }
 ~~~
 
-Show a normal support link when this returns false. The list describes optional permissions at that moment. A permission can change between the check and the action.
+Show a normal support link when this returns false. The list describes available methods at that moment. A permission can change between the check and the action.
 
 ## Test granting and withdrawing access
 
-1. Use a test domain and a non-sensitive product. Leave the optional stock method disabled. Confirm that your fallback appears.
-2. Select the method in Studio. Save and publish the assistant, then reload the test page. Confirm the button works.
-3. Leave the old page open. Clear the permission and save. Try the action again. A disabled method must stop working even from an existing page.
+1. Use a test domain and a non-sensitive product. Leave the stock skill disabled. Confirm that your fallback appears.
+2. Enable the stock skill. Save and publish the assistant, then reload the test page. Confirm the button works.
+3. Leave the old page open. Withdraw the skill entitlement. Try the action again. A disabled method must stop working even from an existing page.
 4. Check a fresh page. The assistant’s primary chat function should still be usable if it remains published and authorized.
 5. Where a signed session is required, verify that a missing or expired session cannot reveal any private detail.
 

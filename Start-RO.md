@@ -1,5 +1,7 @@
 # 🇷🇴 Primii pași cu CAB AI
 
+[Configurarea din Vanilla JS fără cheie API](Vanilla-RO)
+
 Imaginează-ți două întrebări pe care le primește afacerea ta în fiecare zi. „Ce căști aveți sub 100 de lei?” și „Pot muta programarea la 11:30?”. În demonstrație poți urmări răspunsul până la produsul adăugat în coș sau ora schimbată în calendar.
 
 ![Magazin și programări în CAB AI](https://raw.githubusercontent.com/CAB-IT-EXPERT/cabai-js/main/assets/tour.gif)
@@ -43,7 +45,7 @@ Pe site-ul tău poți începe doar cu afișarea produselor. Când vrei să apar�
 
 ## 5. Verifică accesul
 
-Publică asistentul și autorizează domeniul pe care îl deschid clienții. Pentru o acțiune pornită din JavaScript, bifează permisiunea corespunzătoare în **Instalare și cod → Permisiuni Vanilla JS**, salvează și publică. Dacă retragi ulterior permisiunea, accesul se oprește la salvare.
+Publică asistentul și autorizează domeniul site-ului. Verifică prin `window.CABAI.getPermissions()` ce funcții sunt disponibile. Drepturile actuale se aplică automat și paginilor deschise. Pentru configurarea permanentă, titularul sau un membru cu acces confirmă în CAB AI.
 
 Pentru starea unei comenzi, activează skill-ul din **Support**. Integrarea are nevoie de sesiune semnată și de verificarea clientului pe serverul magazinului. Încearcă mai întâi cu două conturi fictive. Fiecare trebuie să își poată vedea doar comenzile proprii.
 

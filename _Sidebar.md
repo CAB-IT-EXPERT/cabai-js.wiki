@@ -22,6 +22,7 @@
 **Explore the SDK**
 
 [🗺️ Complete map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map)<br>
+[Vanilla JS setup](Vanilla) · [Română](Vanilla-RO)<br>
 [🔐 Access and sessions](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Permissions)<br>
 [🧭 Troubleshooting](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Troubleshooting)<br>
 [📚 Releases](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Releases)

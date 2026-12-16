@@ -1,8 +1,8 @@
-# 🌐 Browser · Widget (49)
+# 🌐 Browser · Widget (52)
 
 [🧾 Server · Subscriptions and billing (25)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Billing) · [🗺️ Map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map)
 
-Load the Studio snippet once. After cabai:ready, start with open(). For optional actions check getPermissions() and handle a refusal even after an earlier successful check.
+Load the Studio snippet once. After cabai:ready, start with open(). For skill actions check getPermissions() and handle a refusal even after an earlier successful check.
 
 Each snippet is a separate example. Supply the variables and IDs for your own integration. Run await inside an async function. Review write, publishing and payment operations before execution. They can change live data.
 
@@ -94,6 +94,30 @@ Replace the local page context and return the accepted fields. Supply page, prod
 window.CABAI.setContext({ page: "product", productId: "SKU-42", category: "books" })
 ~~~
 
+### [`initializeWidget(setup)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-initializeWidget)
+
+Open a one-time setup proposal on click. The operator confirms it in CAB AI. Later Studio changes are preserved.
+
+~~~js
+window.CABAI.initializeWidget({ skills: { "calendar-link": true, slots: true, book: true }, booking: { mode: "conversation" } })
+~~~
+
+### [`configureWidget(setup)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-configureWidget)
+
+On click, propose assistant settings, instructions, bookings, store or catalog changes for confirmation in the CAB AI account.
+
+~~~js
+window.CABAI.configureWidget({ instructions: "Prezintă serviciile disponibile.", tone: "friendly" })
+~~~
+
+### [`setBookingHandler(handler)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-setBookingHandler)
+
+Connect the website booking handler. Returns a function to disconnect.
+
+~~~js
+window.CABAI.setBookingHandler((request, options) => crm.handleBooking(request, options))
+~~~
+
 ### [`setCartHandler(handler)`](https://ai.cab-it.ro/en/docs/sdk-map#fn-setCartHandler)
 
 Connect the widget to the store cart. The handler receives the variant, SKU, quantity, expected price, request ID and public variant data. It confirms success with {added: true}. Registration returns a function to disconnect.
@@ -112,7 +136,7 @@ const stop = window.CABAI.on("message.response", () => console.log("OK"))
 
 ### [`getPermissions()`](https://ai.cab-it.ro/en/docs/sdk-map#fn-getPermissions)
 
-Returns allowed with currently enabled optional methods, revision and signed. Access is checked on every call.
+Returns allowed with currently available methods, revision and signed. Access is checked on every call.
 
 ~~~js
 await window.CABAI.getPermissions()

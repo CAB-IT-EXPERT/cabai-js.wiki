@@ -1,6 +1,6 @@
 # 🧾 Server · Subscriptions and billing (25)
 
-[💬 Server · Conversations and integrations (27)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🗺️ Map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map) · [🌐 Browser · Widget (49)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget)
+[💬 Server · Conversations and integrations (27)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🗺️ Map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map) · [🌐 Browser · Widget (52)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget)
 
 Use these calls only from an authorized backend. Some operations affect real subscriptions or payments. Start with a read and review the amount and account before making a change.
 
@@ -206,4 +206,4 @@ Apply a test outcome in the local simulator only.
 await cab.simulateWallet(operatie.id, "confirmed", true)
 ~~~
 
-[💬 Server · Conversations and integrations (27)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🗺️ Map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map) · [🌐 Browser · Widget (49)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget)
+[💬 Server · Conversations and integrations (27)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🗺️ Map](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/SDK-map) · [🌐 Browser · Widget (52)](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget)

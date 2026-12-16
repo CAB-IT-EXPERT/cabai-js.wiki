@@ -8,7 +8,9 @@ Welcome! Try a shop or a salon, then connect your own site. Start with a working
 
 ![Shopping and appointments](https://raw.githubusercontent.com/CAB-IT-EXPERT/cabai-js/main/assets/tour.gif)
 
-## 🗺️ Explore all 165 SDK methods
+[Vanilla JS setup](Vanilla) · [Configurare din JavaScript în română](Vanilla-RO)
+
+## 🗺️ Explore all 168 SDK methods
 
 [🌐 Widget](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget) · [🔑 Account](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Accounts) · [🤖 Assistants](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Assistants) · [📚 Training](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Training) · [💬 Integrations](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Connections) · [🧾 Billing](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Billing)
 

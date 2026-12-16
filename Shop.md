@@ -54,6 +54,6 @@ flowchart LR
 
 For a custom backend, map the confirmed variant to your own inventory and the authenticated basket. Recheck stock, price and quantity at the time of the request. Confirm success only after the store records the change. If a price changes, show the current amount and ask for confirmation again.
 
-**Before launch** · Test one out-of-stock item, one price change, two different visitors, a repeated click and a disabled cart permission. The offline example never opens a checkout.
+**Before launch** · Test one out-of-stock item, one price change, two different visitors, a repeated click and a disabled cart skill. The offline example never opens a checkout.
 
 [Store SDK](https://ai.cab-it.ro/en/docs/store-sdk) · [Browser methods](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Widget) · [Appointments →](https://github.com/CAB-IT-EXPERT/cabai-js/wiki/Appointments)
